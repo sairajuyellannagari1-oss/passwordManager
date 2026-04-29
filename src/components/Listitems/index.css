@@ -1,0 +1,70 @@
+.list-item {
+  height: 130px;
+  width: 280px;
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 15px;
+  border-color: #c3caea;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-right: 10px;
+}
+.profill-logo {
+  height: 50px;
+  width: 50px;
+  border-radius: 50px;
+  background-color: #10b981;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.delete-button {
+  background: none;
+  border: none;
+  height: 40px;
+  width: 40px;
+}
+.delete-image {
+  height: 35px;
+  width: 35px;
+}
+.details {
+  height: 100px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.para1 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Roboto';
+  margin-bottom: -10px;
+}
+.para2 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Roboto';
+  margin-bottom: -10px;
+}
+.para3 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Roboto';
+}
+
+.stars{
+  height: 15px;
+  width: 90px;
+}
